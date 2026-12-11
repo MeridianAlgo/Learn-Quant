@@ -1,8 +1,10 @@
 // Gemini API Chatbot in Node.js
 // This script allows you to chat with Google's Gemini model from the command line.
-// The API key is read from the GEMINI_API_KEY environment variable.
+// The API key is read from the GEMINI_API_KEY environment variable, or from a
+// .env file next to this script (loaded by dotenv).
 // Never paste a real key into this file: it would end up in git history.
 
+import 'dotenv/config'; // Loads GEMINI_API_KEY from .env if present
 import readlineSync from 'readline-sync'; // For command-line input
 import { GoogleGenAI } from '@google/genai'; // Official Gemini API Node.js SDK
 
