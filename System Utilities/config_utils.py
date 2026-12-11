@@ -270,7 +270,7 @@ def demo_config_utils():
     timeout = get_config_value(loaded_config, "api.timeout", 60)
     missing = get_config_value(loaded_config, "missing.key", "default_value")
 
-    print(f"  API Key: {api_key}")
+    print(f"  API Key: {'set (' + str(len(api_key)) + ' characters, not printed)' if api_key else 'not set'}")
     print(f"  Timeout: {timeout}")
     print(f"  Missing key (with default): {missing}")
 

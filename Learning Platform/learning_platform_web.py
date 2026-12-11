@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import os
 from pathlib import Path
 from typing import List
 
@@ -174,4 +175,6 @@ def _render_section(section: LessonSection) -> str:
 
 
 if __name__ == "__main__":
-    app.run(debug=True)
+    # The Werkzeug debugger lets anyone who can reach the page run code on
+    # your machine, so it is opt in: set FLASK_DEBUG=1 for local development.
+    app.run(debug=os.environ.get("FLASK_DEBUG") == "1")

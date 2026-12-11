@@ -216,7 +216,7 @@ def demo_file_io():
     print(f"  ✓ Wrote JSON config to {config_file}")
 
     loaded_config = read_json_file(config_file)
-    print(f"  ✓ Loaded JSON config: {loaded_config['api_key']}")
+    print(f"  ✓ Loaded JSON config with keys: {', '.join(sorted(loaded_config))}")
 
     # CSV operations
     print("\nCSV Operations:")

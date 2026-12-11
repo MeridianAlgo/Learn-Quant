@@ -134,9 +134,30 @@ def generate_api_key(length: int = 32) -> str:
     return secrets.token_urlsafe(length)
 
 
+# PBKDF2 iteration count. Deliberately slow, so a leaked hash cannot be
+# brute forced quickly. OWASP recommends 600,000 for PBKDF2-HMAC-SHA256.
+PBKDF2_ITERATIONS = 600_000
+
+
+def mask_secret(secret: str, visible: int = 4) -> str:
+    """Show only the first few characters of a secret, for logs and printouts.
+
+    Example:
+        >>> mask_secret("sk_live_abcdef123456")
+        'sk_l****************'
+    """
+    if len(secret) <= visible:
+        return "*" * len(secret)
+    return secret[:visible] + "*" * (len(secret) - visible)
+
+
 def hash_api_key(api_key: str, salt: str = None) -> str:
     """
     Hash API key for secure storage.
+
+    Uses PBKDF2-HMAC-SHA256 with a random salt. A single SHA-256 is fast,
+    which is exactly what an attacker with a stolen hash wants, so secrets
+    are stretched through many iterations instead.
 
     Args:
         api_key: API key to hash
@@ -153,8 +174,8 @@ def hash_api_key(api_key: str, salt: str = None) -> str:
     if salt is None:
         salt = secrets.token_hex(16)
 
-    hash_obj = hashlib.sha256((api_key + salt).encode())
-    return f"{salt}:{hash_obj.hexdigest()}"
+    digest = hashlib.pbkdf2_hmac("sha256", api_key.encode(), salt.encode(), PBKDF2_ITERATIONS)
+    return f"{salt}:{digest.hex()}"
 
 
 def verify_api_key(api_key: str, hashed_key: str) -> bool:
@@ -177,8 +198,9 @@ def verify_api_key(api_key: str, hashed_key: str) -> bool:
     """
     try:
         salt, stored_hash = hashed_key.split(":", 1)
-        hash_obj = hashlib.sha256((api_key + salt).encode())
-        return hash_obj.hexdigest() == stored_hash
+        digest = hashlib.pbkdf2_hmac("sha256", api_key.encode(), salt.encode(), PBKDF2_ITERATIONS)
+        # Constant time comparison, so timing does not leak how many characters matched.
+        return secrets.compare_digest(digest.hex(), stored_hash)
     except ValueError:
         return False
 
@@ -193,14 +215,15 @@ def demo_api_utils():
     print("\nAPI Key Generation:")
     for length in [16, 32, 64]:
         api_key = generate_api_key(length)
-        print(f"  {length}-character key: {api_key}")
+        print(f"  {length}-character key: {mask_secret(api_key)} (masked, never log a real key)")
 
     # API key hashing and verification
     print("\nAPI Key Hashing and Verification:")
     original_key = "test_api_key_12345"
     hashed = hash_api_key(original_key)
-    print(f"  Original key: {original_key}")
-    print(f"  Hashed key: {hashed}")
+    print(f"  Original key: {mask_secret(original_key)}")
+    salt, digest = hashed.split(":", 1)
+    print(f"  Stored as salt:hash, hash starts {digest[:12]}...")
 
     # Verification
     is_valid = verify_api_key(original_key, hashed)
