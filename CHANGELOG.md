@@ -37,6 +37,23 @@ patch version fixes them.
 - `statsmodels` and `yfinance` added to `requirements.txt`. The Time Series,
   Statistical Arbitrage and Portfolio Tracker lessons imported them, but a
   clean install did not include them.
+- AI Development lesson: removed merge conflict markers left in
+  `chatbot.js`, `package.json`, `package-lock.json` and `requirements.txt`
+  since the initial import. `chatbot.js` reads `GEMINI_API_KEY` from the
+  environment or a `.env` file.
+
+### Security
+- Upgraded `@google/genai` from 1.8 to 3.9 in the AI Development lesson,
+  clearing 6 Dependabot alerts (4 high) in `ws`, `jws`, `zod` and `uuid`.
+- `Market Data/api_utils.py` hashes API keys with PBKDF2-HMAC-SHA256
+  (600,000 iterations) instead of a single SHA-256, and verifies them with a
+  constant time comparison.
+- Demos in Market Data and System Utilities no longer print API keys.
+- The Learning Platform's Flask debugger is off unless `FLASK_DEBUG=1`.
+- Workflows: explicit read-only token permissions for Lint, and Auto Format
+  only checks out the pushed branch.
+- Secret scanning, push protection and private vulnerability reporting
+  enabled on the repository.
 
 ## [2.16.0] - 2026-11-06
 - Hierarchical Risk Parity, Kernel Density Estimation, Liquidity Measures and
