@@ -3,9 +3,7 @@
   "version": "1.0.0",
   "type": "module",
   "dependencies": {
-    "@google/genai": "^1.8.0",
-    "@google/generative-ai": "^0.3.0",
-    "dotenv": "^16.6.1",
+    "@google/genai": "^3.9.0",
     "readline-sync": "^1.4.10"
   }
 }
