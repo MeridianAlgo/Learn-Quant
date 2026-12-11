@@ -1,0 +1,14 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Ask a question
+    url: https://github.com/MeridianAlgo/Learn-Quant/discussions/categories/q-a
+    about: Stuck on a lesson or a concept? Ask in Q&A, other learners will see the answer too.
+  - name: Share what you built
+    url: https://github.com/MeridianAlgo/Learn-Quant/discussions/categories/show-and-tell
+    about: Built something on top of a lesson? Show it off.
+  - name: Report a security vulnerability
+    url: https://github.com/MeridianAlgo/Learn-Quant/security/advisories/new
+    about: Please report security problems privately, not as a public issue.
+  - name: Documentation site
+    url: https://meridianalgo.github.io/Learn-Quant/
+    about: Searchable lessons, learning paths and a glossary.

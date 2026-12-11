@@ -1,0 +1,17 @@
+name: Improvement
+description: Make an existing lesson clearer, faster, better tested or more complete.
+title: "[Improve]: "
+labels: [ enhancement ]
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson folder
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you change, and why?
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+title: "[Q] "
+labels: [ question ]
+body:
+  - type: markdown
+    attributes:
+      value: Ask anything about a lesson, a concept or getting set up. Mark the reply that helped as the answer.
+  - type: input
+    id: lesson
+    attributes:
+      label: Which lesson is this about? (optional)
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+      description: Say what you tried and where you got stuck. Paste code and output if relevant.
+    validations:
+      required: true

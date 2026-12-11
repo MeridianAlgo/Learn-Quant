@@ -1,0 +1,29 @@
+name: Formula or explanation error
+description: A formula, derivation or explanation in a README or docstring is wrong or misleading.
+title: "[Maths]: "
+labels: [ bug, documentation ]
+body:
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson folder
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong
+      description: Quote the sentence or formula.
+    validations:
+      required: true
+  - type: textarea
+    id: right
+    attributes:
+      label: What it should say
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Reference
+      description: A textbook, paper or other source that backs the correction.

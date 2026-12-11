@@ -1,0 +1,13 @@
+title: "[Show] "
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What did you build?
+      description: Link to code or screenshots. Note which lessons it builds on.
+    validations:
+      required: true
+  - type: textarea
+    id: learned
+    attributes:
+      label: What did you learn along the way?

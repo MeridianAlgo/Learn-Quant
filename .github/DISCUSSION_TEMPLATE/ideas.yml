@@ -1,0 +1,13 @@
+title: "[Idea] "
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: The idea
+      description: A new lesson, a learning path, a change to the docs site, anything.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Who would it help and how?

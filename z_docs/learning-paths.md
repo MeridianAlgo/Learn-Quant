@@ -29,7 +29,18 @@ its track usually cover it.
 6. [Advanced Options Pricing](Advanced Options Pricing.md)
 7. [Finance - Exotic Options](Finance - Exotic Options.md)
 8. [Finance - Implied Volatility Surface](Finance - Implied Volatility Surface.md)
-9. [Finance - Options Strategies](Finance - Options Strategies.md)
+9. [Finance - Variance Swaps](Finance - Variance Swaps.md)
+10. [Finance - Options Strategies](Finance - Options Strategies.md)
+
+## Rates and fixed income
+
+1. [Quantitative Methods - TVM](Quantitative Methods - TVM.md)
+2. [Bond Price and Yield](Bond Price and Yield.md)
+3. [Finance - Duration Convexity](Finance - Duration Convexity.md)
+4. [Finance - Yield Curve](Finance - Yield Curve.md)
+5. [Finance - Interest Rate Swaps](Finance - Interest Rate Swaps.md)
+6. [Quantitative Methods - Interest Rate Models](Quantitative Methods - Interest Rate Models.md)
+7. [Finance - Credit Risk](Finance - Credit Risk.md)
 
 ## Quant research
 
@@ -48,12 +59,14 @@ its track usually cover it.
 
 1. [Python Basics - Pandas](Python Basics - Pandas.md)
 2. [Algorithms - Machine Learning](Algorithms - Machine Learning.md)
-3. [Machine Learning - Feature Engineering](Machine Learning - Feature Engineering.md)
-4. [Machine Learning - Cross Validation](Machine Learning - Cross Validation.md)
-5. [Machine Learning - Logistic Regression](Machine Learning - Logistic Regression.md)
-6. [Machine Learning - Random Forest](Machine Learning - Random Forest.md)
-7. [Machine Learning Time Series](Machine Learning Time Series.md)
-8. [Reinforcement Learning Q Learning](Reinforcement Learning Q Learning.md)
+3. [Quantitative Methods - Fractional Differentiation](Quantitative Methods - Fractional Differentiation.md)
+4. [Machine Learning - Feature Engineering](Machine Learning - Feature Engineering.md)
+5. [Machine Learning - Cross Validation](Machine Learning - Cross Validation.md)
+6. [Machine Learning - Logistic Regression](Machine Learning - Logistic Regression.md)
+7. [Machine Learning - Neural Network](Machine Learning - Neural Network.md)
+8. [Machine Learning - Random Forest](Machine Learning - Random Forest.md)
+9. [Machine Learning Time Series](Machine Learning Time Series.md)
+10. [Reinforcement Learning Q Learning](Reinforcement Learning Q Learning.md)
 
 ## Portfolio and risk
 

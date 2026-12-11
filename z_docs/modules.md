@@ -73,6 +73,7 @@ Statistics, time series, stochastic processes and numerical methods, built from 
 | [Extreme Value Theory](Quantitative Methods - Extreme Value Theory.md) | Advanced | Python | Most risk models assume returns are normally distributed. |
 | [Factor Models](Quantitative Methods - Factor Models.md) | Advanced | Python | Factor models explain asset returns as a linear combination of systematic factors plus a stock-specific residual. |
 | [Fourier Analysis](Quantitative Methods - Fourier Analysis.md) | Advanced | Python | A price series is a sum of waves if you are willing to look at it that way. |
+| [Fractional Differentiation](Quantitative Methods - Fractional Differentiation.md) | Advanced | Python | Prices are not stationary, so most models cannot use them as they are. |
 | [GARCH](Quantitative Methods - GARCH.md) | Advanced | Python | GARCH (Generalized Autoregressive Conditional Heteroskedasticity) captures volatility clustering — high-volatility days tend to follow high-volatility days. |
 | [Hypothesis Testing](Quantitative Methods - Hypothesis Testing.md) | Advanced | Python | You found an edge. The average daily return of your strategy is positive, one backtest beats another, a signal seems to predict the next move. |
 | [Interest Rate Models](Quantitative Methods - Interest Rate Models.md) | Advanced | Python | Continuous-time models for the evolution of the short (instantaneous) interest rate. |
@@ -115,10 +116,12 @@ Option pricing and Greeks, bonds and yield curves, valuation and sizing.
 | [FX Tools](Finance - FX Tools.md) | Intermediate | Python | Core analytics for foreign exchange markets: no-arbitrage pricing, option valuation, and cross-rate calculations. |
 | [Greeks Calculator](Finance - Greeks Calculator.md) | Intermediate | Python | The Options Greeks measure the sensitivity of an option's price to changes in underlying market parameters. |
 | [Implied Volatility Surface](Finance - Implied Volatility Surface.md) | Intermediate | Python | Black-Scholes turns *volatility into a price*. |
+| [Interest Rate Swaps](Finance - Interest Rate Swaps.md) | Intermediate | Python | An interest rate swap trades a fixed coupon for a floating one on the same notional. |
 | [Kelly Criterion](Finance - Kelly Criterion.md) | Intermediate | Python | The Kelly Criterion determines the optimal fraction of capital to allocate to maximize the long-run geometric growth rate of wealth. |
 | [Options Strategies](Finance - Options Strategies.md) | Intermediate | Python | Options strategies combine multiple option legs (calls and puts at different strikes and expiries) to create specific risk/reward profiles. |
 | [Position Sizing](Finance - Position Sizing.md) | Intermediate | Python | Position sizing is the most underrated skill in quantitative trading. |
 | [Transaction Cost Analysis](Finance - Transaction Cost Analysis.md) | Intermediate | Python | Tools for measuring execution quality and estimating market impact. |
+| [Variance Swaps](Finance - Variance Swaps.md) | Intermediate | Python | A variance swap pays the difference between the variance a stock realises over the life of the trade and a strike fixed on day one. |
 | [Volatility Calculator](Finance - Volatility Calculator.md) | Intermediate | Python | Calculate various volatility metrics for financial instruments. |
 | [Yield Curve](Finance - Yield Curve.md) | Intermediate | Python | The yield curve is the most closely watched chart in global finance. |
 | [Monte Carlo Simulation - JavaScript](Monte Carlo Simulation - JavaScript.md) | Intermediate | JavaScript | A pure JavaScript Monte Carlo engine for portfolio simulation and European option pricing via geometric Brownian motion (GBM). |
@@ -192,6 +195,7 @@ Classifiers, clustering, trees and reinforcement learning, with the leakage trap
 | [K-Means Clustering](Machine Learning - K-Means Clustering.md) | Advanced | Python | Given a few hundred stocks and their return characteristics, which ones behave alike? |
 | [Logistic Regression](Machine Learning - Logistic Regression.md) | Advanced | Python | Linear regression predicts a number. Logistic regression predicts a *probability* — the chance an example belongs to the positive class — which is exactly the question behind *"will tomorrow be an up day?"*, *"will this... |
 | [Naive Bayes](Machine Learning - Naive Bayes.md) | Advanced | Python | Bayes' theorem tells you how to update a belief about a class label after seeing evidence. |
+| [Neural Network](Machine Learning - Neural Network.md) | Advanced | Python | A neural network is a stack of linear maps with a non linear function between each pair. |
 | [Random Forest](Machine Learning - Random Forest.md) | Advanced | Python | This module provides a basic implementation of a Random Forest Predictor for quantitative finance. |
 | [Support Vector Machine](Machine Learning - Support Vector Machine.md) | Advanced | Python | Most classifiers stop as soon as they find a line that separates the two classes. |
 | [Machine Learning Time Series](Machine Learning Time Series.md) | Advanced | Python | Applying incredibly sophisticated statistical and advanced computational matrix calculating algorithms to historical sequential asset prices explicitly enables quantitative researchers to discover heavily latent non... |

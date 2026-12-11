@@ -1,0 +1,50 @@
+name: Lesson request
+description: Suggest a new topic to cover.
+title: "[Lesson]: "
+labels: [ lesson-request ]
+body:
+  - type: markdown
+    attributes:
+      value: Please search existing lesson requests first and add a thumbs up to ones you want.
+  - type: input
+    id: topic
+    attributes:
+      label: Topic
+      placeholder: Heston model calibration
+    validations:
+      required: true
+  - type: dropdown
+    id: track
+    attributes:
+      label: Track
+      options:
+        - Python Fundamentals
+        - Data Structures and Algorithms
+        - Advanced Python
+        - Quantitative Methods
+        - Options, Derivatives and Finance
+        - Risk and Performance
+        - Portfolio Management
+        - Strategies
+        - AI and Machine Learning
+        - Market Microstructure
+        - Utilities and Tools
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What should a reader be able to do afterwards?
+    validations:
+      required: true
+  - type: textarea
+    id: refs
+    attributes:
+      label: References
+      description: Papers, book chapters or articles the lesson could follow.
+  - type: checkboxes
+    id: help
+    attributes:
+      label: Contributing
+      options:
+        - label: I would like to write this lesson myself

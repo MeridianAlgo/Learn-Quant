@@ -1,6 +1,6 @@
 # Getting started
 
-Learn-Quant is 138 separate folders. There is no package to
+Learn-Quant is 142 separate folders. There is no package to
 install and nothing to build. Clone it, install the requirements once, and run
 whichever lesson you want.
 

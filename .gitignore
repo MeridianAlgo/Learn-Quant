@@ -88,3 +88,9 @@ secrets.json
 # Claude Code local state
 .claude/
 .claude-memory/
+
+# Coverage output
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/

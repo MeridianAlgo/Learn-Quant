@@ -38,6 +38,27 @@ Implied volatility
 :   The volatility that makes a pricing model match the market price of an
     option. See [Finance - Implied Volatility Surface](Finance - Implied Volatility Surface.md).
 
+Variance swap
+:   A contract paying realised variance minus a fixed strike. Its fair strike
+    is replicated by a strip of out of the money options weighted by
+    `1 / K^2`. See [Finance - Variance Swaps](Finance - Variance Swaps.md).
+
+## Rates
+
+Interest rate swap
+:   An exchange of fixed coupons for floating ones on the same notional. See
+    [Finance - Interest Rate Swaps](Finance - Interest Rate Swaps.md).
+
+Bootstrapping
+:   Solving for discount factors one maturity at a time so that every quoted
+    instrument reprices exactly. See
+    [Finance - Interest Rate Swaps](Finance - Interest Rate Swaps.md).
+
+DV01
+:   The change in value for a one basis point rise in rates. See
+    [Finance - Interest Rate Swaps](Finance - Interest Rate Swaps.md) and
+    [Finance - Duration Convexity](Finance - Duration Convexity.md).
+
 ## Risk
 
 Value at Risk
@@ -62,6 +83,11 @@ Stationarity
 :   A series whose mean, variance and autocorrelation do not drift over time.
     Many methods assume it. See [Quantitative Methods - Time Series](Quantitative Methods - Time Series.md).
 
+Fractional differentiation
+:   Differencing a series by a fraction between 0 and 1, so it becomes
+    stationary while keeping most of its memory. See
+    [Quantitative Methods - Fractional Differentiation](Quantitative Methods - Fractional Differentiation.md).
+
 Cointegration
 :   Two wandering series whose spread does not wander. The basis of pairs
     trading. See [Quantitative Methods - Cointegration](Quantitative Methods - Cointegration.md).
@@ -75,6 +101,11 @@ Bandwidth
 :   The width of the bump placed on each point in a kernel density estimate.
     It matters far more than the bump's shape. See
     [Quantitative Methods - Kernel Density Estimation](Quantitative Methods - Kernel Density Estimation.md).
+
+Backpropagation
+:   The chain rule applied layer by layer to get every gradient in a neural
+    network in one backward pass. See
+    [Machine Learning - Neural Network](Machine Learning - Neural Network.md).
 
 Monte Carlo
 :   Estimating something by simulating many random outcomes and averaging. See

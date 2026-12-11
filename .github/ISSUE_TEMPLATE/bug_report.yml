@@ -1,0 +1,42 @@
+name: Bug report
+description: Code that crashes, gives a wrong answer, or a test that fails.
+title: "[Bug]: "
+labels: [ bug, triage ]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting. A wrong number is just as much a bug as a crash.
+  - type: input
+    id: lesson
+    attributes:
+      label: Lesson folder
+      placeholder: Finance - Interest Rate Swaps
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include the full traceback or the output you got.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What you expected
+      description: If it is a maths error, a reference (textbook, paper, closed form) helps a lot.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        cd "Finance - Interest Rate Swaps"
+        python swaps.py
+  - type: input
+    id: env
+    attributes:
+      label: Environment
+      placeholder: Python 3.12, NumPy 2.1, Windows 11

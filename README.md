@@ -1,12 +1,15 @@
-# Learn-Quant: Quantitative Finance & Python (v2.16.0)
+# Learn-Quant: Quantitative Finance & Python (v2.17.0)
 
 [![Lint](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/lint.yml/badge.svg)](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/lint.yml)
 [![Auto Format](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/autoformat.yml/badge.svg)](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/autoformat.yml)
+[![Tests](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/tests.yml/badge.svg)](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/tests.yml)
+[![CodeQL](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/codeql.yml/badge.svg)](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/codeql.yml)
 [![Docs](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/pages.yml/badge.svg)](https://meridianalgo.github.io/Learn-Quant/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
-[![Python 3.9+](https://img.shields.io/badge/python-3.9%2B-blue.svg)](https://www.python.org/)
-[![Modules](https://img.shields.io/badge/modules-138-0f6b4c.svg)](https://meridianalgo.github.io/Learn-Quant/modules/)
-[![Tests](https://img.shields.io/badge/tests-839%20passing-0f6b4c.svg)](z_tests/)
+[![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
+[![Modules](https://img.shields.io/badge/modules-142-0f6b4c.svg)](https://meridianalgo.github.io/Learn-Quant/modules/)
+[![Tests](https://img.shields.io/badge/tests-904%20passing-0f6b4c.svg)](z_tests/)
+[![Discussions](https://img.shields.io/github/discussions/MeridianAlgo/Learn-Quant?color=0f6b4c)](https://github.com/MeridianAlgo/Learn-Quant/discussions)
 
 **Welcome to Learn-Quant**, your all-in-one, open-source toolkit for mastering algorithmic trading, quantitative finance theory, and professional Python engineering. Every folder is a fully self-contained lesson: run it, read it, extend it.
 
@@ -19,20 +22,23 @@ difficulty badges and copy-paste run commands.
 
 ---
 
-## What is New in v2.16.0
+## What is New in v2.17.0
 
-Four new lessons on how portfolios get built and how orders get filled, plus a redesign of the docs site.
+Four new lessons covering rates, volatility trading, feature preparation and neural networks, plus the full set of GitHub community and security tooling.
 
-* **Portfolio Management, Hierarchical Risk Parity** clusters assets by correlation, reorders the covariance matrix into blocks, and splits capital down the tree without ever inverting a matrix, with the clustering written out by hand.
-* **Quantitative Methods, Kernel Density Estimation** smooths a return distribution with Gaussian or Epanechnikov kernels, explains why Silverman's bandwidth beats Scott's on fat tailed data, and reads VaR off the smoothed CDF.
-* **Market Microstructure, Liquidity Measures** backs trading costs out of cheap data with the Roll, Corwin Schultz, Amihud and Kyle estimators, plus effective and realised spreads when you do have quotes.
-* **Strategies, Optimal Execution** solves Almgren and Chriss in closed form, traces the cost against risk frontier, and shows why the first step away from TWAP is cheap.
-* **Docs site redesign** drops the gradient hero and icon cards for a plain reading layout: serif headings, one accent colour, tables for the module index, and a short metadata line on each lesson.
-* **Test suite grows** with 76 new unit tests, bringing it to **839 passing**, up from 763.
+* **Finance, Interest Rate Swaps** bootstraps a discount curve from par swap quotes, prices payer and receiver swaps off it, and measures DV01 by bumping the quotes and rebuilding the curve.
+* **Finance, Variance Swaps** replicates the fair variance strike from a strip of out of the money options with the same discrete formula behind the VIX, and shows how skew, convexity and mark to market work.
+* **Quantitative Methods, Fractional Differentiation** differences a price series by a fraction, scans `d` against a hand written ADF test, and finds the smallest `d` that is stationary while keeping most of the memory.
+* **Machine Learning, Neural Network** builds a multilayer perceptron with NumPy alone, with backpropagation, momentum, L2, and a finite difference gradient check, and solves a regime problem logistic regression cannot.
+* **Repository tooling** adds a test workflow (Python 3.10 to 3.13 plus the JavaScript suites), CodeQL code scanning, Dependabot, issue and pull request templates, discussion templates, and contributing, security, code of conduct, citation and changelog files.
+* **README directory** now lists every one of the 142 modules. Eighteen older lessons were missing from the tables.
+* **Dependency fix**: `statsmodels` and `yfinance` are now in `requirements.txt`, so a clean install runs every Python test.
+* **Test suite grows** with 65 new unit tests, bringing it to **904 passing**, up from 839.
 
 ### Previous Releases
 | Version | Highlights |
 |---|---|
+| v2.16.0 | Hierarchical Risk Parity, Kernel Density Estimation, Liquidity Measures, Optimal Execution, docs redesign, suite to 839 tests |
 | v2.15.0 | Fourier Analysis, Support Vector Machine, JavaScript Risk Metrics and Portfolio Analytics, suite to 763 tests |
 | v2.14.0 | Jensen's Alpha, K Nearest Neighbors, Entropy, suite to 702 tests |
 | v2.13.0 | Treynor Ratio, Interpolation, Naive Bayes, suite to 645 tests |
@@ -54,7 +60,7 @@ Four new lessons on how portfolios get built and how orders get filled, plus a r
 
 ## Overview
 
-Learn-Quant is a curated collection of **138 self-contained modules** designed to bridge the gap between academic theory and production-grade code. Whether you are a student, a software engineer moving into finance, or a trader learning to code, this repository gives you the building blocks to go from Python fundamentals all the way to HFT execution systems and ML-driven strategies.
+Learn-Quant is a curated collection of **142 self-contained modules** designed to bridge the gap between academic theory and production-grade code. Whether you are a student, a software engineer moving into finance, or a trader learning to code, this repository gives you the building blocks to go from Python fundamentals all the way to HFT execution systems and ML-driven strategies.
 
 ### Key Learning Outcomes
 - **Master Quant Strategies**: Pairs Trading, Momentum, Mean Reversion, Market Making, Statistical Arbitrage
@@ -81,6 +87,8 @@ Learn-Quant is a curated collection of **138 self-contained modules** designed t
 | `Python Basics - Pandas` | DataFrames, resampling, rolling windows, groupby, SMA crossover backtest |
 | `Python Basics - Comprehensions` | List/dict/set comprehensions, generators, map/filter/reduce, accumulate |
 | `Python Basics - Dates and Times` | Trading-day counting, T+N settlement, ACT/365, ACT/360 and 30/360 day-count conventions |
+| `Python Basics - Imports and Modules` | `import` forms, safe optional imports, where a module was loaded from, `sys.path` and the standard library vs third party split |
+| `Python Basics - Essential Libraries` | A guided tour of NumPy, pandas, SciPy, matplotlib and friends, with availability checks and a short demo of each |
 
 ---
 
@@ -152,6 +160,12 @@ Learn-Quant is a curated collection of **138 self-contained modules** designed t
 | `Quantitative Methods - Bayesian Inference` | Beta-Binomial and Normal-Normal conjugate updating, credible intervals, shrinkage of noisy estimates |
 | `Quantitative Methods - Kernel Density Estimation` | Gaussian and Epanechnikov KDE, Silverman and Scott bandwidths, smoothed CDF, KDE VaR, smoothed bootstrap |
 | `Quantitative Methods - Hypothesis Testing` | One sample and Welch two sample t tests, z test, confidence intervals, p values for telling a real edge from noise |
+| `Quantitative Methods - Markov Chains` | Transition matrices, n step probabilities, stationary distribution, simulated regime paths, expected return times |
+| `Quantitative Methods - Monte Carlo Integration` | Plain and antithetic Monte Carlo integration, error shrinking as 1/sqrt(n), pricing a European call by simulation |
+| `Quantitative Methods - Interpolation` | Linear interpolation and natural cubic splines written out by hand, applied to yield and vol curves |
+| `Quantitative Methods - Entropy` | Shannon entropy, normalised entropy, KL divergence and mutual information on discretised returns |
+| `Quantitative Methods - Fourier Analysis` | Discrete Fourier transform, periodogram, low pass filtering, reconstruction and autocorrelation via the FFT |
+| `Quantitative Methods - Fractional Differentiation` | Fractional difference weights, fixed width window, hand written ADF test, minimum stationary `d` and memory retained |
 
 ---
 
@@ -165,10 +179,12 @@ Learn-Quant is a curated collection of **138 self-contained modules** designed t
 | `Black-Scholes Option Pricing` | European call/put pricing, all five Greeks, implied vol, includes interactive tutorial |
 | `Advanced Options Pricing` | Binomial trees, finite-difference methods, American options |
 | `Options Pricing - JavaScript` | Full Black-Scholes in pure JS: price, Greeks, IV bisection solver |
+| `Options Pricing - Binomial Tree` | Cox-Ross-Rubinstein trees for European and American options, convergence to Black-Scholes, implied vol |
 | `Finance - Greeks Calculator` | Delta, Gamma, Theta, Vega, Rho across a full options chain |
 | `Finance - Exotic Options` | Barriers, Asian, Lookback, Digital, analytical and Monte Carlo pricing |
 | `Finance - Implied Volatility Surface` | Black-Scholes IV inversion (Newton + bisection), bilinear vol surface, skew and term structure |
 | `Finance - Options Strategies` | Spreads, straddles, strangles, condors, payoff diagrams and breakeven analysis |
+| `Finance - Variance Swaps` | Realised variance, vega and variance notional, option strip replication of the fair strike, skew, vol swap convexity, mark to market |
 | `Options Chain Simulator` | Synthetic options chain generation with vol surface interpolation |
 | `Technical Indicators` | SMA, EMA, RSI (Wilder), MACD, Bollinger Bands, ATR, Python and JavaScript |
 | `Monte Carlo Simulation - JavaScript` | GBM paths, correlated multi-asset portfolio MC, antithetic variates, VaR/CVaR |
@@ -180,6 +196,7 @@ Learn-Quant is a curated collection of **138 self-contained modules** designed t
 | `Bond Price and Yield` | Yield-to-maturity, duration, convexity, zero-coupon and coupon bonds |
 | `Finance - Duration Convexity` | Modified/effective duration, convexity adjustment, immunisation |
 | `Finance - Yield Curve` | Nelson-Siegel fitting, forward rate extraction, curve shape classification |
+| `Finance - Interest Rate Swaps` | Par curve interpolation, discount factor bootstrapping, zero and forward rates, par swap rate, swap PV, DV01, cash flow tables |
 | `Discounted Cash Flow (DCF)` | DCF valuation, terminal value, sensitivity analysis |
 | `CAPM` | Capital Asset Pricing Model, beta estimation, security market line |
 | `Finance - Beta Calculator` | Rolling beta, market beta vs. sector beta |
@@ -211,6 +228,10 @@ Learn-Quant is a curated collection of **138 self-contained modules** designed t
 | `Finance - Calmar Ratio` | Compound annual growth over maximum drawdown, MAR ratio, drawdown adjusted scoring of a track record |
 | `Finance - Performance Attribution` | Brinson-Hood-Beebower allocation/selection/interaction decomposition |
 | `Finance - Information Ratio` | Active return, tracking error, Information Ratio, CAPM-based appraisal ratio |
+| `Finance - Treynor Ratio` | Excess return per unit of beta, annualised Treynor, when it beats Sharpe for a sleeve inside a larger book |
+| `Finance - Jensens Alpha` | CAPM expected return, Jensen's alpha, annualised alpha and its t statistic |
+| `Finance - Omega Ratio` | Probability weighted gains over losses above a threshold, the Omega curve, converting annual thresholds to periodic |
+| `Risk Metrics - JavaScript` | Volatility, max drawdown, Sharpe, Sortino, Calmar, historical VaR and CVaR in dependency free JavaScript |
 | `Finance - Expected Shortfall` | ES/CVaR: parametric, historical, and Monte Carlo approaches |
 
 **Portfolio Management**
@@ -223,6 +244,7 @@ Learn-Quant is a curated collection of **138 self-contained modules** designed t
 | `Portfolio Management - Black Litterman` | Black-Litterman model, investor views, posterior allocation |
 | `Portfolio Management - Risk Parity` | Inverse-volatility, Equal Risk Contribution (ERC), and custom risk-budget portfolios |
 | `Portfolio Management - Hierarchical Risk Parity` | Correlation distance, single linkage clustering, quasi diagonalisation, recursive bisection |
+| `Portfolio Analytics - JavaScript` | Covariance and correlation matrices, minimum variance and tangency weights, risk contributions, diversification ratio in JavaScript |
 | `Monte Carlo Portfolio Simulator` | Multi-path portfolio simulation, probability-of-ruin, wealth distribution |
 
 **Strategies**
@@ -251,6 +273,12 @@ Learn-Quant is a curated collection of **138 self-contained modules** designed t
 | `Machine Learning - Feature Engineering` | Stationary feature matrix, RSI/momentum/volatility, triple-barrier labels, leak-free purged split |
 | `Machine Learning - K-Means Clustering` | k-means++ from scratch, inertia/elbow and silhouette to choose k, asset clustering |
 | `Machine Learning - Gradient Descent` | Batch and stochastic gradient descent fitting a linear model on NumPy, learning rate and feature scaling intuition |
+| `Machine Learning - Logistic Regression` | Sigmoid, log loss, gradient fitting, probability outputs and decision thresholds for up or down calls |
+| `Machine Learning - Neural Network` | Multilayer perceptron from scratch: backpropagation, momentum, L2, He and Xavier initialisation, gradient checking |
+| `Machine Learning - K Nearest Neighbors` | Distance based classification, feature scaling, choosing k, the curse of dimensionality |
+| `Machine Learning - Naive Bayes` | Gaussian Naive Bayes from scratch, log posteriors, class probabilities |
+| `Machine Learning - Support Vector Machine` | Linear SVM trained on the hinge loss, margins, regularisation strength |
+| `Machine Learning - Cross Validation` | Train/test split, k fold, walk forward splits, why shuffled CV leaks on time series |
 | `Machine Learning - Random Forest` | Random forests for return prediction, feature importance, walk-forward CV |
 | `Machine Learning Time Series` | LSTM, gradient boosting on financial time-series, train/test discipline |
 | `Reinforcement Learning Q Learning` | Q-learning trading agent, reward engineering, policy evaluation |
@@ -348,12 +376,32 @@ node riskMetrics.js
 cd "Portfolio Analytics - JavaScript"
 node portfolioAnalytics.js
 
-# New in v2.16.0
+# Portfolio and execution (v2.16.0)
 cd "Portfolio Management - Hierarchical Risk Parity"
 python hrp.py
 
 cd "Strategies - Optimal Execution"
 python optimal_execution.py
+
+# New in v2.17.0
+cd "Finance - Interest Rate Swaps"
+python swaps.py
+
+cd "Finance - Variance Swaps"
+python variance_swaps.py
+
+cd "Quantitative Methods - Fractional Differentiation"
+python fracdiff.py
+
+cd "Machine Learning - Neural Network"
+python neural_network.py
+```
+
+### Running the Tests
+```bash
+pip install -r requirements.txt -r requirements-dev.txt
+pytest z_tests -q                                  # Python suite
+for f in z_tests/*_js.js; do node "$f"; done       # JavaScript suites
 ```
 
 ### Recommended Learning Path
@@ -381,28 +429,37 @@ Prefer a goal-driven route? The docs site has curated **[learning paths](https:/
 
 | Category | Count |
 |---|---|
-| Total modules | 138 |
-| Python lesson files | 150 |
+| Total modules | 142 |
+| Python lesson files | 154 |
 | JavaScript modules | 9 |
 | Modules with interactive tutorials | 4 |
-| Test files | 96 |
-| Tests passing | 839 |
+| Test files | 100 |
+| Tests passing | 904 |
 
 ---
 
+## Community
+
+* **Questions, ideas and show and tell** go in [Discussions](https://github.com/MeridianAlgo/Learn-Quant/discussions).
+* **Found a bug or a wrong formula?** Open an [issue](https://github.com/MeridianAlgo/Learn-Quant/issues/new/choose).
+* **Want a lesson that is not here?** Use the lesson request template, or vote on an existing one.
+* **Security problem?** Please report it privately, see [SECURITY.md](SECURITY.md).
+
 ## Contributing
-Contributions are welcome.
-- **Found a bug?** Open an Issue.
-- **Have a new strategy?** Fork the repo and submit a Pull Request.
-- **Documentation improvements?** We love those too.
+
+Contributions are welcome. Read [CONTRIBUTING.md](CONTRIBUTING.md) for the lesson layout, the checks to run before a pull request, and the house style. Everyone taking part is expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md).
+
+## Citing
+
+If Learn-Quant helped your research or course, GitHub's "Cite this repository" button uses [CITATION.cff](CITATION.cff).
 
 ---
 
 ### License
-This project is open-sourced under the MIT License.
+This project is open-sourced under the [MIT License](LICENSE). It is teaching material, not investment advice. See the [CHANGELOG](CHANGELOG.md) for release history.
 
 ---
 
-**Learn-Quant v2.16.0**
+**Learn-Quant v2.17.0**
 *Quantitative Finance | Algorithmic Trading | Python Mastery*
 **Maintained by MeridianAlgo**

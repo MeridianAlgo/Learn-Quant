@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "If you use Learn-Quant in research or teaching, please cite it as below."
+title: "Learn-Quant: Quantitative Finance and Python"
+type: software
+authors:
+  - name: "MeridianAlgo"
+repository-code: "https://github.com/MeridianAlgo/Learn-Quant"
+url: "https://meridianalgo.github.io/Learn-Quant/"
+abstract: >-
+  An open source collection of self-contained, tested lessons in quantitative
+  finance, algorithmic trading and Python, from language fundamentals to
+  derivatives pricing, portfolio construction, market microstructure and
+  machine learning.
+keywords:
+  - quantitative finance
+  - algorithmic trading
+  - python
+  - education
+  - derivatives
+  - machine learning
+license: MIT
+version: "2.17.0"
+date-released: "2026-12-10"

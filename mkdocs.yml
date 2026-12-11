@@ -143,6 +143,7 @@ nav:
           - "Quantitative Methods - Extreme Value Theory": Quantitative Methods - Extreme Value Theory.md
           - "Quantitative Methods - Factor Models": Quantitative Methods - Factor Models.md
           - "Quantitative Methods - Fourier Analysis": Quantitative Methods - Fourier Analysis.md
+          - "Quantitative Methods - Fractional Differentiation": Quantitative Methods - Fractional Differentiation.md
           - "Quantitative Methods - GARCH": Quantitative Methods - GARCH.md
           - "Quantitative Methods - Hypothesis Testing": Quantitative Methods - Hypothesis Testing.md
           - "Quantitative Methods - Interest Rate Models": Quantitative Methods - Interest Rate Models.md
@@ -179,10 +180,12 @@ nav:
           - "Finance - FX Tools": Finance - FX Tools.md
           - "Finance - Greeks Calculator": Finance - Greeks Calculator.md
           - "Finance - Implied Volatility Surface": Finance - Implied Volatility Surface.md
+          - "Finance - Interest Rate Swaps": Finance - Interest Rate Swaps.md
           - "Finance - Kelly Criterion": Finance - Kelly Criterion.md
           - "Finance - Options Strategies": Finance - Options Strategies.md
           - "Finance - Position Sizing": Finance - Position Sizing.md
           - "Finance - Transaction Cost Analysis": Finance - Transaction Cost Analysis.md
+          - "Finance - Variance Swaps": Finance - Variance Swaps.md
           - "Finance - Volatility Calculator": Finance - Volatility Calculator.md
           - "Finance - Yield Curve": Finance - Yield Curve.md
           - "Monte Carlo Simulation - JavaScript": Monte Carlo Simulation - JavaScript.md
@@ -232,6 +235,7 @@ nav:
       - "Machine Learning - K-Means Clustering": Machine Learning - K-Means Clustering.md
       - "Machine Learning - Logistic Regression": Machine Learning - Logistic Regression.md
       - "Machine Learning - Naive Bayes": Machine Learning - Naive Bayes.md
+      - "Machine Learning - Neural Network": Machine Learning - Neural Network.md
       - "Machine Learning - Random Forest": Machine Learning - Random Forest.md
       - "Machine Learning - Support Vector Machine": Machine Learning - Support Vector Machine.md
       - "Machine Learning Time Series": Machine Learning Time Series.md

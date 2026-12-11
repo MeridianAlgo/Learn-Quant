@@ -43,10 +43,10 @@ SKIP_DIRS = {
 
 # Lessons added in the latest release, shown on the home page.
 RECENT = [
-    "Portfolio Management - Hierarchical Risk Parity",
-    "Quantitative Methods - Kernel Density Estimation",
-    "Market Microstructure - Liquidity Measures",
-    "Strategies - Optimal Execution",
+    "Finance - Interest Rate Swaps",
+    "Finance - Variance Swaps",
+    "Quantitative Methods - Fractional Differentiation",
+    "Machine Learning - Neural Network",
 ]
 
 # ---------------------------------------------------------------------------
@@ -624,7 +624,18 @@ its track usually cover it.
 6. [Advanced Options Pricing](Advanced Options Pricing.md)
 7. [Finance - Exotic Options](Finance - Exotic Options.md)
 8. [Finance - Implied Volatility Surface](Finance - Implied Volatility Surface.md)
-9. [Finance - Options Strategies](Finance - Options Strategies.md)
+9. [Finance - Variance Swaps](Finance - Variance Swaps.md)
+10. [Finance - Options Strategies](Finance - Options Strategies.md)
+
+## Rates and fixed income
+
+1. [Quantitative Methods - TVM](Quantitative Methods - TVM.md)
+2. [Bond Price and Yield](Bond Price and Yield.md)
+3. [Finance - Duration Convexity](Finance - Duration Convexity.md)
+4. [Finance - Yield Curve](Finance - Yield Curve.md)
+5. [Finance - Interest Rate Swaps](Finance - Interest Rate Swaps.md)
+6. [Quantitative Methods - Interest Rate Models](Quantitative Methods - Interest Rate Models.md)
+7. [Finance - Credit Risk](Finance - Credit Risk.md)
 
 ## Quant research
 
@@ -643,12 +654,14 @@ its track usually cover it.
 
 1. [Python Basics - Pandas](Python Basics - Pandas.md)
 2. [Algorithms - Machine Learning](Algorithms - Machine Learning.md)
-3. [Machine Learning - Feature Engineering](Machine Learning - Feature Engineering.md)
-4. [Machine Learning - Cross Validation](Machine Learning - Cross Validation.md)
-5. [Machine Learning - Logistic Regression](Machine Learning - Logistic Regression.md)
-6. [Machine Learning - Random Forest](Machine Learning - Random Forest.md)
-7. [Machine Learning Time Series](Machine Learning Time Series.md)
-8. [Reinforcement Learning Q Learning](Reinforcement Learning Q Learning.md)
+3. [Quantitative Methods - Fractional Differentiation](Quantitative Methods - Fractional Differentiation.md)
+4. [Machine Learning - Feature Engineering](Machine Learning - Feature Engineering.md)
+5. [Machine Learning - Cross Validation](Machine Learning - Cross Validation.md)
+6. [Machine Learning - Logistic Regression](Machine Learning - Logistic Regression.md)
+7. [Machine Learning - Neural Network](Machine Learning - Neural Network.md)
+8. [Machine Learning - Random Forest](Machine Learning - Random Forest.md)
+9. [Machine Learning Time Series](Machine Learning Time Series.md)
+10. [Reinforcement Learning Q Learning](Reinforcement Learning Q Learning.md)
 
 ## Portfolio and risk
 
@@ -718,6 +731,27 @@ Implied volatility
 :   The volatility that makes a pricing model match the market price of an
     option. See [Finance - Implied Volatility Surface](Finance - Implied Volatility Surface.md).
 
+Variance swap
+:   A contract paying realised variance minus a fixed strike. Its fair strike
+    is replicated by a strip of out of the money options weighted by
+    `1 / K^2`. See [Finance - Variance Swaps](Finance - Variance Swaps.md).
+
+## Rates
+
+Interest rate swap
+:   An exchange of fixed coupons for floating ones on the same notional. See
+    [Finance - Interest Rate Swaps](Finance - Interest Rate Swaps.md).
+
+Bootstrapping
+:   Solving for discount factors one maturity at a time so that every quoted
+    instrument reprices exactly. See
+    [Finance - Interest Rate Swaps](Finance - Interest Rate Swaps.md).
+
+DV01
+:   The change in value for a one basis point rise in rates. See
+    [Finance - Interest Rate Swaps](Finance - Interest Rate Swaps.md) and
+    [Finance - Duration Convexity](Finance - Duration Convexity.md).
+
 ## Risk
 
 Value at Risk
@@ -742,6 +776,11 @@ Stationarity
 :   A series whose mean, variance and autocorrelation do not drift over time.
     Many methods assume it. See [Quantitative Methods - Time Series](Quantitative Methods - Time Series.md).
 
+Fractional differentiation
+:   Differencing a series by a fraction between 0 and 1, so it becomes
+    stationary while keeping most of its memory. See
+    [Quantitative Methods - Fractional Differentiation](Quantitative Methods - Fractional Differentiation.md).
+
 Cointegration
 :   Two wandering series whose spread does not wander. The basis of pairs
     trading. See [Quantitative Methods - Cointegration](Quantitative Methods - Cointegration.md).
@@ -755,6 +794,11 @@ Bandwidth
 :   The width of the bump placed on each point in a kernel density estimate.
     It matters far more than the bump's shape. See
     [Quantitative Methods - Kernel Density Estimation](Quantitative Methods - Kernel Density Estimation.md).
+
+Backpropagation
+:   The chain rule applied layer by layer to get every gradient in a neural
+    network in one backward pass. See
+    [Machine Learning - Neural Network](Machine Learning - Neural Network.md).
 
 Monte Carlo
 :   Estimating something by simulating many random outcomes and averaging. See
@@ -793,7 +837,7 @@ lesson directly.
 
 ### Which Python version?
 
-3.9 or later. CI runs 3.11.
+3.10 or later. CI runs the tests on 3.10, 3.11, 3.12 and 3.13.
 
 ### Can I use the code in my own project?
 
@@ -812,9 +856,14 @@ No. It is teaching material.
 ## Contributing
 
 Bug reports and pull requests are welcome on
-[GitHub](https://github.com/MeridianAlgo/Learn-Quant). To change a page on
-this site, edit the `README.md` in the lesson's folder. The site is rebuilt
-from those on every push to `main`.
+[GitHub](https://github.com/MeridianAlgo/Learn-Quant). Questions, lesson ideas
+and things you have built go in
+[Discussions](https://github.com/MeridianAlgo/Learn-Quant/discussions). The
+full guide is in
+[CONTRIBUTING.md](https://github.com/MeridianAlgo/Learn-Quant/blob/main/CONTRIBUTING.md).
+
+To change a page on this site, edit the `README.md` in the lesson's folder.
+The site is rebuilt from those on every push to `main`.
 
 A new lesson should have:
 
@@ -831,6 +880,9 @@ ruff format .
 pytest z_tests -q
 python docs_builder.py
 ```
+
+Security problems should be reported privately, see
+[SECURITY.md](https://github.com/MeridianAlgo/Learn-Quant/blob/main/SECURITY.md).
 """
 
 

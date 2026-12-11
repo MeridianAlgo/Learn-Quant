@@ -7,7 +7,7 @@ lesson directly.
 
 ### Which Python version?
 
-3.9 or later. CI runs 3.11.
+3.10 or later. CI runs the tests on 3.10, 3.11, 3.12 and 3.13.
 
 ### Can I use the code in my own project?
 
@@ -26,9 +26,14 @@ No. It is teaching material.
 ## Contributing
 
 Bug reports and pull requests are welcome on
-[GitHub](https://github.com/MeridianAlgo/Learn-Quant). To change a page on
-this site, edit the `README.md` in the lesson's folder. The site is rebuilt
-from those on every push to `main`.
+[GitHub](https://github.com/MeridianAlgo/Learn-Quant). Questions, lesson ideas
+and things you have built go in
+[Discussions](https://github.com/MeridianAlgo/Learn-Quant/discussions). The
+full guide is in
+[CONTRIBUTING.md](https://github.com/MeridianAlgo/Learn-Quant/blob/main/CONTRIBUTING.md).
+
+To change a page on this site, edit the `README.md` in the lesson's folder.
+The site is rebuilt from those on every push to `main`.
 
 A new lesson should have:
 
@@ -45,3 +50,6 @@ ruff format .
 pytest z_tests -q
 python docs_builder.py
 ```
+
+Security problems should be reported privately, see
+[SECURITY.md](https://github.com/MeridianAlgo/Learn-Quant/blob/main/SECURITY.md).
