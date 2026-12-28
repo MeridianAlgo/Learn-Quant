@@ -1,4 +1,4 @@
-# Learn-Quant: Quantitative Finance & Python (v2.17.0)
+# Learn-Quant: Quantitative Finance & Python (v2.18.0)
 
 [![Lint](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/lint.yml/badge.svg)](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/lint.yml)
 [![Auto Format](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/autoformat.yml/badge.svg)](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/autoformat.yml)
@@ -7,8 +7,8 @@
 [![Docs](https://github.com/MeridianAlgo/Learn-Quant/actions/workflows/pages.yml/badge.svg)](https://meridianalgo.github.io/Learn-Quant/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
-[![Modules](https://img.shields.io/badge/modules-142-0f6b4c.svg)](https://meridianalgo.github.io/Learn-Quant/modules/)
-[![Tests](https://img.shields.io/badge/tests-904%20passing-0f6b4c.svg)](z_tests/)
+[![Modules](https://img.shields.io/badge/modules-145-0f6b4c.svg)](https://meridianalgo.github.io/Learn-Quant/modules/)
+[![Tests](https://img.shields.io/badge/tests-939%20passing-0f6b4c.svg)](z_tests/)
 [![Discussions](https://img.shields.io/github/discussions/MeridianAlgo/Learn-Quant?color=0f6b4c)](https://github.com/MeridianAlgo/Learn-Quant/discussions)
 
 **Welcome to Learn-Quant**, your all-in-one, open-source toolkit for mastering algorithmic trading, quantitative finance theory, and professional Python engineering. Every folder is a fully self-contained lesson: run it, read it, extend it.
@@ -22,22 +22,19 @@ difficulty badges and copy-paste run commands.
 
 ---
 
-## What is New in v2.17.0
+## What is New in v2.18.0
 
-Four new lessons covering rates, volatility trading, feature preparation and neural networks, plus the full set of GitHub community and security tooling.
+Three short lessons on backtest honesty, portfolio insurance and futures.
 
-* **Finance, Interest Rate Swaps** bootstraps a discount curve from par swap quotes, prices payer and receiver swaps off it, and measures DV01 by bumping the quotes and rebuilding the curve.
-* **Finance, Variance Swaps** replicates the fair variance strike from a strip of out of the money options with the same discrete formula behind the VIX, and shows how skew, convexity and mark to market work.
-* **Quantitative Methods, Fractional Differentiation** differences a price series by a fraction, scans `d` against a hand written ADF test, and finds the smallest `d` that is stationary while keeping most of the memory.
-* **Machine Learning, Neural Network** builds a multilayer perceptron with NumPy alone, with backpropagation, momentum, L2, and a finite difference gradient check, and solves a regime problem logistic regression cannot.
-* **Repository tooling** adds a test workflow (Python 3.10 to 3.13 plus the JavaScript suites), CodeQL code scanning, Dependabot, issue and pull request templates, discussion templates, and contributing, security, code of conduct, citation and changelog files.
-* **README directory** now lists every one of the 142 modules. Eighteen older lessons were missing from the tables.
-* **Dependency fix**: `statsmodels` and `yfinance` are now in `requirements.txt`, so a clean install runs every Python test.
-* **Test suite grows** with 65 new unit tests, bringing it to **904 passing**, up from 839.
+* **Quantitative Methods, Deflated Sharpe Ratio** asks whether the best of many backtests beats what luck alone would have produced, and how long a track record needs to be.
+* **Portfolio Management, CPPI** protects a floor by sizing the risky position off the cushion above it, and shows the one day fall that breaks the guarantee.
+* **Finance, Futures Curve** covers cost of carry, contango, backwardation, convenience yield and why a long position can lose money while spot stands still.
+* **35 new unit tests**, bringing the suite to **939 passing**.
 
 ### Previous Releases
 | Version | Highlights |
 |---|---|
+| v2.17.0 | Interest Rate Swaps, Variance Swaps, Fractional Differentiation, Neural Network, CI and community files, suite to 904 tests |
 | v2.16.0 | Hierarchical Risk Parity, Kernel Density Estimation, Liquidity Measures, Optimal Execution, docs redesign, suite to 839 tests |
 | v2.15.0 | Fourier Analysis, Support Vector Machine, JavaScript Risk Metrics and Portfolio Analytics, suite to 763 tests |
 | v2.14.0 | Jensen's Alpha, K Nearest Neighbors, Entropy, suite to 702 tests |
@@ -60,7 +57,7 @@ Four new lessons covering rates, volatility trading, feature preparation and neu
 
 ## Overview
 
-Learn-Quant is a curated collection of **142 self-contained modules** designed to bridge the gap between academic theory and production-grade code. Whether you are a student, a software engineer moving into finance, or a trader learning to code, this repository gives you the building blocks to go from Python fundamentals all the way to HFT execution systems and ML-driven strategies.
+Learn-Quant is a curated collection of **145 self-contained modules** designed to bridge the gap between academic theory and production-grade code. Whether you are a student, a software engineer moving into finance, or a trader learning to code, this repository gives you the building blocks to go from Python fundamentals all the way to HFT execution systems and ML-driven strategies.
 
 ### Key Learning Outcomes
 - **Master Quant Strategies**: Pairs Trading, Momentum, Mean Reversion, Market Making, Statistical Arbitrage
@@ -166,6 +163,7 @@ Learn-Quant is a curated collection of **142 self-contained modules** designed t
 | `Quantitative Methods - Entropy` | Shannon entropy, normalised entropy, KL divergence and mutual information on discretised returns |
 | `Quantitative Methods - Fourier Analysis` | Discrete Fourier transform, periodogram, low pass filtering, reconstruction and autocorrelation via the FFT |
 | `Quantitative Methods - Fractional Differentiation` | Fractional difference weights, fixed width window, hand written ADF test, minimum stationary `d` and memory retained |
+| `Quantitative Methods - Deflated Sharpe Ratio` | Probabilistic and deflated Sharpe ratio, luck hurdle across many trials, minimum track record length |
 
 ---
 
@@ -197,6 +195,7 @@ Learn-Quant is a curated collection of **142 self-contained modules** designed t
 | `Finance - Duration Convexity` | Modified/effective duration, convexity adjustment, immunisation |
 | `Finance - Yield Curve` | Nelson-Siegel fitting, forward rate extraction, curve shape classification |
 | `Finance - Interest Rate Swaps` | Par curve interpolation, discount factor bootstrapping, zero and forward rates, par swap rate, swap PV, DV01, cash flow tables |
+| `Finance - Futures Curve` | Cost of carry, implied convenience yield, contango and backwardation, roll yield, spot and roll return split |
 | `Discounted Cash Flow (DCF)` | DCF valuation, terminal value, sensitivity analysis |
 | `CAPM` | Capital Asset Pricing Model, beta estimation, security market line |
 | `Finance - Beta Calculator` | Rolling beta, market beta vs. sector beta |
@@ -244,6 +243,7 @@ Learn-Quant is a curated collection of **142 self-contained modules** designed t
 | `Portfolio Management - Black Litterman` | Black-Litterman model, investor views, posterior allocation |
 | `Portfolio Management - Risk Parity` | Inverse-volatility, Equal Risk Contribution (ERC), and custom risk-budget portfolios |
 | `Portfolio Management - Hierarchical Risk Parity` | Correlation distance, single linkage clustering, quasi diagonalisation, recursive bisection |
+| `Portfolio Management - CPPI` | Constant proportion portfolio insurance, floor and cushion, leverage cap, gap risk, drawdown against buy and hold |
 | `Portfolio Analytics - JavaScript` | Covariance and correlation matrices, minimum variance and tangency weights, risk contributions, diversification ratio in JavaScript |
 | `Monte Carlo Portfolio Simulator` | Multi-path portfolio simulation, probability-of-ruin, wealth distribution |
 
@@ -383,7 +383,17 @@ python hrp.py
 cd "Strategies - Optimal Execution"
 python optimal_execution.py
 
-# New in v2.17.0
+# New in v2.18.0
+cd "Quantitative Methods - Deflated Sharpe Ratio"
+python deflated_sharpe.py
+
+cd "Portfolio Management - CPPI"
+python cppi.py
+
+cd "Finance - Futures Curve"
+python futures_curve.py
+
+# Rates and machine learning (v2.17.0)
 cd "Finance - Interest Rate Swaps"
 python swaps.py
 
@@ -429,12 +439,12 @@ Prefer a goal-driven route? The docs site has curated **[learning paths](https:/
 
 | Category | Count |
 |---|---|
-| Total modules | 142 |
-| Python lesson files | 154 |
+| Total modules | 145 |
+| Python lesson files | 157 |
 | JavaScript modules | 9 |
 | Modules with interactive tutorials | 4 |
-| Test files | 100 |
-| Tests passing | 904 |
+| Test files | 103 |
+| Tests passing | 939 |
 
 ---
 
@@ -460,6 +470,6 @@ This project is open-sourced under the [MIT License](LICENSE). It is teaching ma
 
 ---
 
-**Learn-Quant v2.17.0**
+**Learn-Quant v2.18.0**
 *Quantitative Finance | Algorithmic Trading | Python Mastery*
 **Maintained by MeridianAlgo**

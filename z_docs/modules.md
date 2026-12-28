@@ -69,6 +69,7 @@ Statistics, time series, stochastic processes and numerical methods, built from 
 | [Bootstrap](Quantitative Methods - Bootstrap.md) | Advanced | Python | The bootstrap estimates the sampling distribution of any statistic by resampling the observed data with replacement — no normality assumption required. |
 | [Cointegration](Quantitative Methods - Cointegration.md) | Advanced | Python | Cointegration: two non-stationary series whose linear combination is stationary. |
 | [Copulas](Quantitative Methods - Copulas.md) | Advanced | Python | This module demonstrates the concept of Copulas, specifically the Gaussian Copula, used in quantitative finance to model the dependency structure between multivariate random variables. |
+| [Deflated Sharpe Ratio](Quantitative Methods - Deflated Sharpe Ratio.md) | Advanced | Python | Test enough strategies on the same history and one of them will look brilliant by luck alone. |
 | [Entropy](Quantitative Methods - Entropy.md) | Advanced | Python | Entropy measures how surprised you should expect to be. |
 | [Extreme Value Theory](Quantitative Methods - Extreme Value Theory.md) | Advanced | Python | Most risk models assume returns are normally distributed. |
 | [Factor Models](Quantitative Methods - Factor Models.md) | Advanced | Python | Factor models explain asset returns as a linear combination of systematic factors plus a stock-specific residual. |
@@ -114,6 +115,7 @@ Option pricing and Greeks, bonds and yield curves, valuation and sizing.
 | [Exotic Options](Finance - Exotic Options.md) | Intermediate | Python | Monte Carlo pricing for path-dependent options that have no simple closed-form solution (or where the path matters, not just the terminal price). |
 | [Expected Shortfall](Finance - Expected Shortfall.md) | Intermediate | Python | Expected Shortfall (ES), also called Conditional Value at Risk (CVaR), measures the expected loss given that losses exceed the VaR threshold. |
 | [FX Tools](Finance - FX Tools.md) | Intermediate | Python | Core analytics for foreign exchange markets: no-arbitrage pricing, option valuation, and cross-rate calculations. |
+| [Futures Curve](Finance - Futures Curve.md) | Intermediate | Python | A futures curve shows the price agreed today for delivery at each future date, and its slope decides what a long position earns when spot goes nowhere. |
 | [Greeks Calculator](Finance - Greeks Calculator.md) | Intermediate | Python | The Options Greeks measure the sensitivity of an option's price to changes in underlying market parameters. |
 | [Implied Volatility Surface](Finance - Implied Volatility Surface.md) | Intermediate | Python | Black-Scholes turns *volatility into a price*. |
 | [Interest Rate Swaps](Finance - Interest Rate Swaps.md) | Intermediate | Python | An interest rate swap trades a fixed coupon for a floating one on the same notional. |
@@ -159,6 +161,7 @@ Mean variance, risk parity, Black Litterman and other ways to size a book.
 | [Portfolio Analytics - JavaScript](Portfolio Analytics - JavaScript.md) | Advanced | JavaScript | A portfolio is not the sum of its holdings, and the whole of portfolio theory follows from that one fact. |
 | [Portfolio Management](Portfolio Management.md) | Advanced | Python | This folder contains utilities for portfolio management, risk analysis, and investment optimization. |
 | [Black Litterman](Portfolio Management - Black Litterman.md) | Advanced | Python | The Black-Litterman (1990) model addresses the instability of mean-variance optimization by blending market equilibrium returns with investor views using Bayesian updating. |
+| [CPPI](Portfolio Management - CPPI.md) | Advanced | Python | Constant proportion portfolio insurance keeps a portfolio above a floor without buying a single option. |
 | [Hierarchical Risk Parity](Portfolio Management - Hierarchical Risk Parity.md) | Advanced | Python | Markowitz optimisation needs the inverse of the covariance matrix, and the inverse of a noisy matrix is mostly noise. |
 | [Risk Parity](Portfolio Management - Risk Parity.md) | Advanced | Python | Risk parity builds a portfolio where every asset contributes the same amount of risk to the total — not the same amount of capital. |
 | [Portfolio Optimizer](Portfolio Optimizer.md) | Advanced | Python | This utility helps you find the best mix of assets for a portfolio, balancing risk and return using the foundation of Modern Portfolio Theory (MPT). |

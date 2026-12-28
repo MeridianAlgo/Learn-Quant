@@ -4,6 +4,18 @@ All notable changes to Learn-Quant are listed here. The project follows
 [Semantic Versioning](https://semver.org/): a minor version adds lessons, a
 patch version fixes them.
 
+## [2.18.0] - 2026-12-27
+
+### Added
+- **Quantitative Methods - Deflated Sharpe Ratio**: probabilistic Sharpe ratio, expected best Sharpe
+  across many trials, deflated Sharpe ratio, minimum track record length.
+- **Portfolio Management - CPPI**: floor and cushion allocation, leverage cap, breach
+  return, drawdown comparison against buy and hold.
+- **Finance - Futures Curve**: cost of carry, implied convenience yield, curve shape,
+  roll yield, spot and roll return decomposition.
+- 35 new unit tests (939 passing).
+- "Futures and commodities" learning path and new glossary entries.
+
 ## [2.17.0] - 2026-12-10
 
 ### Added
@@ -116,6 +128,7 @@ patch version fixes them.
 ## [2.0.0]
 - Performance Analysis utilities: Hurst, Omega, Tail, Gain-Pain.
 
+[2.18.0]: https://github.com/MeridianAlgo/Learn-Quant/releases/tag/v2.18.0
 [2.17.0]: https://github.com/MeridianAlgo/Learn-Quant/releases/tag/v2.17.0
-[2.16.0]: https://github.com/MeridianAlgo/Learn-Quant/compare/v2.15.0...main
+[2.16.0]: https://github.com/MeridianAlgo/Learn-Quant/compare/v2.15.0...8e9ae65
 [2.15.0]: https://github.com/MeridianAlgo/Learn-Quant/releases/tag/v2.15.0

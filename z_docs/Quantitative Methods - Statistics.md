@@ -347,7 +347,7 @@ python "statistics_tutorial.py"
 - [Quantitative Methods - Bootstrap](Quantitative Methods - Bootstrap.md): The bootstrap estimates the sampling distribution of any statistic by resampling the observed data with replacement — no normality assumption required.
 - [Quantitative Methods - Cointegration](Quantitative Methods - Cointegration.md): Cointegration: two non-stationary series whose linear combination is stationary.
 - [Quantitative Methods - Copulas](Quantitative Methods - Copulas.md): This module demonstrates the concept of Copulas, specifically the Gaussian Copula, used in quantitative finance to model the dependency structure between multivariate random variables.
+- [Quantitative Methods - Deflated Sharpe Ratio](Quantitative Methods - Deflated Sharpe Ratio.md): Test enough strategies on the same history and one of them will look brilliant by luck alone.
 - [Quantitative Methods - Entropy](Quantitative Methods - Entropy.md): Entropy measures how surprised you should expect to be.
-- [Quantitative Methods - Extreme Value Theory](Quantitative Methods - Extreme Value Theory.md): Most risk models assume returns are normally distributed.
 
 [Every module on one page](modules.md) or [suggested reading orders](learning-paths.md).

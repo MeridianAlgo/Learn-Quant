@@ -11,8 +11,8 @@ Only the latest release on the `main` branch receives fixes.
 
 | Version | Supported |
 |---|---|
-| 2.17.x | Yes |
-| < 2.17 | No |
+| 2.18.x | Yes |
+| < 2.18 | No |
 
 ## Reporting a vulnerability
 

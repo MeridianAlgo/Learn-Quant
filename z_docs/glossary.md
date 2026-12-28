@@ -38,6 +38,14 @@ Implied volatility
 :   The volatility that makes a pricing model match the market price of an
     option. See [Finance - Implied Volatility Surface](Finance - Implied Volatility Surface.md).
 
+Contango and backwardation
+:   A futures curve that rises with maturity is in contango, one that falls is
+    in backwardation. See [Finance - Futures Curve](Finance - Futures Curve.md).
+
+Roll yield
+:   The return from a futures contract sliding along an unchanged curve toward
+    spot. Negative in contango. See [Finance - Futures Curve](Finance - Futures Curve.md).
+
 Variance swap
 :   A contract paying realised variance minus a fixed strike. Its fair strike
     is replicated by a strip of out of the money options weighted by
@@ -78,6 +86,11 @@ Sharpe ratio
     [Sharpe and Sortino Ratio](Sharpe and Sortino Ratio.md).
 
 ## Statistics
+
+Deflated Sharpe ratio
+:   The probability that a Sharpe ratio beats what the luckiest of many
+    skill-free strategies would have scored. See
+    [Quantitative Methods - Deflated Sharpe Ratio](Quantitative Methods - Deflated Sharpe Ratio.md).
 
 Stationarity
 :   A series whose mean, variance and autocorrelation do not drift over time.
@@ -125,6 +138,11 @@ Hierarchical risk parity
 :   Risk parity applied down a tree of correlated clusters, which avoids
     inverting the covariance matrix. See
     [Portfolio Management - Hierarchical Risk Parity](Portfolio Management - Hierarchical Risk Parity.md).
+
+CPPI
+:   Constant proportion portfolio insurance: hold a multiple of the cushion
+    above a protected floor in the risky asset. See
+    [Portfolio Management - CPPI](Portfolio Management - CPPI.md).
 
 Beta
 :   How much an asset moves with the market. See [CAPM](CAPM.md) and

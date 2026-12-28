@@ -42,6 +42,13 @@ its track usually cover it.
 6. [Quantitative Methods - Interest Rate Models](Quantitative Methods - Interest Rate Models.md)
 7. [Finance - Credit Risk](Finance - Credit Risk.md)
 
+## Futures and commodities
+
+1. [Quantitative Methods - TVM](Quantitative Methods - TVM.md)
+2. [Finance - Futures Curve](Finance - Futures Curve.md)
+3. [Quantitative Methods - Principal Component Analysis](Quantitative Methods - Principal Component Analysis.md)
+4. [Strategies - Trend Following](Strategies - Trend Following.md)
+
 ## Quant research
 
 1. [Quantitative Methods - Statistics](Quantitative Methods - Statistics.md)
@@ -54,6 +61,7 @@ its track usually cover it.
 8. [Quantitative Methods - Extreme Value Theory](Quantitative Methods - Extreme Value Theory.md)
 9. [Strategies - Statistical Arbitrage](Strategies - Statistical Arbitrage.md)
 10. [Quantitative Methods - Bootstrap](Quantitative Methods - Bootstrap.md)
+11. [Quantitative Methods - Deflated Sharpe Ratio](Quantitative Methods - Deflated Sharpe Ratio.md)
 
 ## Machine learning on market data
 
@@ -79,6 +87,7 @@ its track usually cover it.
 7. [Value at Risk (VaR)](Value at Risk (VaR).md)
 8. [Finance - Expected Shortfall](Finance - Expected Shortfall.md)
 9. [Finance - Information Ratio](Finance - Information Ratio.md)
+10. [Portfolio Management - CPPI](Portfolio Management - CPPI.md)
 
 ## Execution and trading costs
 

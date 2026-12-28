@@ -27,8 +27,8 @@ python "copula_modeling.py"
 - [Quantitative Methods - Bayesian Inference](Quantitative Methods - Bayesian Inference.md): A strategy wins 7 of its first 10 trades.
 - [Quantitative Methods - Bootstrap](Quantitative Methods - Bootstrap.md): The bootstrap estimates the sampling distribution of any statistic by resampling the observed data with replacement — no normality assumption required.
 - [Quantitative Methods - Cointegration](Quantitative Methods - Cointegration.md): Cointegration: two non-stationary series whose linear combination is stationary.
+- [Quantitative Methods - Deflated Sharpe Ratio](Quantitative Methods - Deflated Sharpe Ratio.md): Test enough strategies on the same history and one of them will look brilliant by luck alone.
 - [Quantitative Methods - Entropy](Quantitative Methods - Entropy.md): Entropy measures how surprised you should expect to be.
 - [Quantitative Methods - Extreme Value Theory](Quantitative Methods - Extreme Value Theory.md): Most risk models assume returns are normally distributed.
-- [Quantitative Methods - Factor Models](Quantitative Methods - Factor Models.md): Factor models explain asset returns as a linear combination of systematic factors plus a stock-specific residual.
 
 [Every module on one page](modules.md) or [suggested reading orders](learning-paths.md).
