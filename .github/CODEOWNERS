@@ -1,2 +1,3 @@
-# Default reviewers for everything in the repository.
-* @MeridianAlgo
+# Who GitHub asks to review a pull request. The last matching line wins.
+# Owners must be people or teams with write access; the organization itself is not a valid owner.
+* @MeridianAlgo-Developer
